@@ -1,0 +1,8 @@
+[project]
+name = "cedulas-api"
+version = "1.0.0"
+requires-python = ">=3.11"
+dependencies = ["fastapi", "uvicorn", "scikit-learn==1.7.2", "pandas", "joblib", "pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

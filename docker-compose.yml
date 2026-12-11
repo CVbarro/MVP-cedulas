@@ -1,0 +1,13 @@
+services:
+  api:
+    build: ./api
+    ports:
+      - "8000:8000"
+  app:
+    image: nginx:alpine
+    volumes:
+      - ./app:/usr/share/nginx/html:ro
+    ports:
+      - "5500:80"
+    depends_on:
+      - api
