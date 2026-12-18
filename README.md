@@ -8,6 +8,8 @@
 
 Aplicação full stack que classifica uma cédula como **autêntica** ou **falsa** a partir de quatro medidas numéricas extraídas de sua imagem. O modelo de machine learning é treinado em um notebook, exportado como arquivo e servido de forma embarcada por uma API.
 
+**Vídeo de apresentação:** https://www.loom.com/share/860a514a16bf4f3e8a6fc454617f6447
+
 > MVP desenvolvido para a pós-graduação, integrando as disciplinas Engenharia de Sistemas de Software Inteligentes, Desenvolvimento Full Stack Básico e Desenvolvimento de Software Seguro.
 
 ## Sumário
